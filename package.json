@@ -1,0 +1,32 @@
+{
+  "name": "claude-skills-pack",
+  "version": "0.1.0",
+  "description": "A pack of Claude skills you can install with one npx command.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "claude-skills": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anthonymankaho/claude-skills.git"
+  },
+  "homepage": "https://github.com/anthonymankaho/claude-skills#readme",
+  "bugs": {
+    "url": "https://github.com/anthonymankaho/claude-skills/issues"
+  }
+}
